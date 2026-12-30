@@ -2140,7 +2140,7 @@ export default [
                 githubUrl: 'https://github.com/ChrisHKAI/astra63-cases',
                 image: HOST + 'images/astra63-cases.webp',
             },
-            {
+{
                 id: 'paper-terrain',
                 name: 'paper-terrain',
                 name_en: 'paper-terrain',
@@ -2166,6 +2166,33 @@ export default [
                 openUrl: 'https://shitou186.github.io/atlas-world-map',
                 githubUrl: 'https://github.com/shitou186/atlas-world-map',
                 image: HOST + 'images/atlas-world-map.webp',
+            },
+            {
+                id: 'spark-shadow',
+                name: 'spark-shadow',
+                name_en: 'spark-shadow',
+                author: 'AUTO',
+                openUrl: 'https://hh-hang.github.io/spark-shadow/',
+                githubUrl: 'https://github.com/hh-hang/spark-shadow',
+                image: HOST + 'images/spark-shadow.webp',
+            },
+            {
+                id: 'gongqing-campus-demo',
+                name: 'gongqing-campus-demo',
+                name_en: 'gongqing-campus-demo',
+                author: 'AUTO',
+                openUrl: 'https://liushan-github.github.io/gongqing-campus-demo',
+                githubUrl: 'https://github.com/liushan-github/gongqing-digital-campus-3d',
+                image: HOST + 'images/gongqing-campus-demo.webp',
+            },
+            {
+                id: 'humanoit',
+                name: 'humanoit',
+                name_en: 'humanoit',
+                author: 'AUTO',
+                openUrl: 'https://humanoit.dev/',
+                githubUrl: 'https://github.com/azakhary/humanoit',
+                image: HOST + 'images/humanoit.webp',
             },
         ]
     }
